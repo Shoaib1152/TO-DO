@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+button{
+    cursor: pointer;
+}
+body{
+    display:flex;
+    justify-content:center;
+    height: 100vh;
+     background:#00120b;
+    position: relative;
+}
+#container{
+    padding: 10px 20px 20px 15px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    background:linear-gradient(
+        to bottom right,#bfdfd4,#b2e4b8);
+    position: absolute;
+    top: 80px;
+    width:80vh;
+    box-shadow: 2px 2px 2px #79b78b;
+    filter:drop-shadow(1px 5px 5px #1c3222);
+    line-height: 40px;
+    overflow:hidden;
+}
+#container h2{
+    color: #0d3a52;
+    font-size: 26px;
+    padding:0 0 2px 10px;
+}
+#container #inputarea{
+    display: flex;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px #236b7d;
+}
+#container #inputarea input{
+    height:45px;
+    width:100%;
+    padding:15px;
+    font-size: 16px;
+    background-color: #ffffff;
+    font-weight: 600;
+    font-family:cursive;
+    border:transparent;
+    outline:none;
+    border-radius:15px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+#container #inputarea button{
+    width:20%;
+    border:transparent;
+    outline: none;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 16px;
+    font-family:cursive;
+    background-color:#27788e;
+    transition: 0.3s;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+#container #inputarea button:hover{
+    background-color: #1b4a5f;
+}
+#container #inputarea button:active{
+    background-color:#184584;
+}
+#container #list-container{
+    margin-top: 10px;
+    margin-left: 15px;
+    padding: 15px;
+}
+ul li{
+    list-style:none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    user-select: none;
+    font-weight: 600;
+    color: #1f3a03;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+ul li span{
+    position: absolute;
+    right:  0px;
+    font-size: 20px;
+    height: 30px;
+    width: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 40%;
+    transition: 0.3s;
+}
+ul li span:hover{
+    background-color:#5f856240;
+}
+
+ul li::before{
+    content:'';
+    position:absolute;
+    left: -22px;
+    top: 2px;
+    font-family: "Font Awesome 7 Free";
+    font-weight: 500;
+    content:"\f111";
+    color: #176305;
+}
+ul li.checked{
+    text-decoration:line-through;
+}
+ul li.checked::before{
+    font-weight: 600;
+    content:"\f058";
+}
+
+#container #clear-button button{
+    background: transparent;
+    outline: none;
+    border:3px groove transparent;
+    color: #1c6e28;
+    font-size: 15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding:10px;
+    border-radius: 12px;
+    transition: 0.4s ease;
+    margin: 10px;
+    box-shadow: 2px 1px 2px #2d735e ,-2px -1px 2px #2d734b;
+}
+#container #clear-button button:hover{
+    background-color: #345a4d;
+    border-style:solid;
+    color: aliceblue;
+}

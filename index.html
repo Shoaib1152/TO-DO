@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+</head>
+<body>
+    <section id="container">
+        <div id="title">
+            <h2>To-Do-List <small><i class="fa-solid fa-list"></i></small></h2>
+            <div id="inputarea">
+                <input type="text" id="textarea" placeholder="add your task">
+                <button onclick="addTask()">Add</button>
+            </div>  
+        </div>
+        <ul id="list-container">
+        </ul>
+        <div id="clear-button">
+            <button onClick="clearTasks()">Clear All</button>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
